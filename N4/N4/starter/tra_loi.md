@@ -1,8 +1,11 @@
-# Kết quả đối chiếu bài N3
-Đã áp dụng Flexbox cho .site-header, .site-nav ul, .search-form và flex: 1; min-width: 0; cho .search-form input trong css/style.css.
-- **390 px (điện thoại):**
-  - Bề rộng ô nhập (.search-form input): ~224px (đối chiếu lại trên DevTools nếu lệch vài px)
-  - Đối chiếu: Mép phải nút "Tìm" trùng với mép phải vùng nội dung (phần xanh lam) của `.search-form`, cuối dòng không còn khoảng trống.
-- **1280 px (máy tính):**
-  - Bề rộng ô nhập (.search-form input): ~1114px (đối chiếu lại trên DevTools nếu lệch vài px)
-  - Đối chiếu: Mép phải nút "Tìm" trùng với mép phải vùng nội dung (phần xanh lam) của `.search-form`, cuối dòng không còn khoảng trống.
+# Kết quả đối chiếu bài N4
+## 390 px (điện thoại)
+- Thẻ 1 (126 loài cá nước ngọt): rộng 171 px, cao 109.2 px
+- Thẻ 2 (2 lần cho cá ăn mỗi ngày): rộng 171 px, cao 109.2 px
+- Thẻ 3 (1 bể chạm tay, xuống dòng): rộng 358 px, cao 86.8 px
+## 1280 px (máy tính)
+- Thẻ 1 (126 loài cá nước ngọt): rộng 405.3 px, cao 86.8 px
+- Thẻ 2 (2 lần cho cá ăn mỗi ngày): rộng 405.3 px, cao 86.8 px
+- Thẻ 3 (1 bể chạm tay): rộng 405.3 px, cao 86.8 px
+## Vì sao các thẻ cùng hàng cao bằng nhau mà không cần đặt `height`
+.stats là flex container và giữ giá trị mặc định align-items: stretch, nên các thẻ trên cùng một hàng tự giãn chiều cao theo thẻ có nội dung cao nhất trong hàng đó.
